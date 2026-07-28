@@ -1,0 +1,3 @@
+Stanowisko: AI Project Manager
+Wymagania: Doświadczenie w prowadzeniu projektów IT, znajomość cyklu życia oprogramowania, rozumienie architektury RAG oraz modeli LLM. Silne umiejętności analityczne i abstrakcyjne myślenie.
+Obowiązki: Koordynacja zespołu inżynierów, wdrażanie innowacyjnych rozwiązań sztucznej inteligencji, optymalizacja procesów biznesowych.
